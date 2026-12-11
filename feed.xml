@@ -5,11 +5,175 @@
     <description>A personal mix: fresh episodes from Oliver's favorite podcasts, a few at a time, refreshed daily.</description>
     <link>https://github.com/</link>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:21:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:21:30 +0000</lastBuildDate>
     <itunes:author>Oliver</itunes:author>
     <itunes:summary>A personal mix: fresh episodes from Oliver's favorite podcasts, a few at a time, refreshed daily.</itunes:summary>
     <itunes:explicit>yes</itunes:explicit>
     <itunes:image href="https://raw.githubusercontent.com/hzector/podcast-picks/main/o-fresh-cover.png" />
+    <item>
+      <title>Search Engine: Deep State vs Lemonade Stand</title>
+      <description>&lt;p&gt;The story of one man’s quest to solve a problem that everybody agrees on, but no one can get solved.&amp;nbsp;&lt;/p&gt;&lt;p&gt;“&lt;a target="_blank" rel="noopener noreferrer nofollow" href="https://gophouse.org/posts/rep-cavitt-urges-lemonade-stand-advocates-to-reach-out-to-senate-leadership-for-a-vote"&gt;Rep. Cavitt Urges Lemonade Stand Advocates to Reach Out To Senate Leadership for a Vote”&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a target="_blank" rel="noopener noreferrer nofollow" href="https://searchengine.supercast.com/#subscribe"&gt;Sign up for Incognito Mode&lt;/a&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;a target="_blank" rel="noopener noreferrer nofollow" href="https://searchengine.supercast.com/gifts/new"&gt;Gift a subscription&lt;/a&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Check out our &lt;a target="_blank" rel="noopener noreferrer nofollow" href="https://merch.ambientinks.com/collections/searchengine"&gt;merch&lt;/a&gt;!&lt;/p&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 14:20:18 +0000</pubDate>
+      <guid isPermaLink="false">fc81198a-8aa7-11f0-a931-8b8eace57797</guid>
+      <enclosure url="https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8238799/8238799_2026-04-14-011639.192.mp3?rssID=6042" length="55223275" type="audio/mpeg" />
+      <itunes:duration>2300</itunes:duration>
+    </item>
+    <item>
+      <title>The Ben Shapiro Show: Ben Shapiro Plays The Ultimate Guessing Game</title>
+      <description>🎉 Black Friday Sale is now available!!&amp;nbsp; 60% OFF annual memberships: https://get.dailywire.com
+
+
+
+Ben Shapiro takes a break from politics to play Hedbanz, the hilarious headband guessing game, against his producers, Savy and Sarah.
+
+
+
+- - -
+
+
+
+Today’s Sponsor:
+
+
+
+Jackery - Be prepared for the unexpected with Jackery, a leader in solar generators, portable power stations, and home backup power solutions. From winter storms to unexpected outages, Jackery helps households take greater control of their energy needs.
+
+Shop at https://www.jackery.com/ and get an additional 5% off orders of $1,500 or more with code SHAPIRO, valid through December 30, 2026.
+
+
+
+- - -
+
+
+
+DailyWire:
+
+
+
+Become a Daily Wire Member and watch all of our content ad-free: https://dailywire.com/subscribe
+
+
+
+📲 Download the free Daily Wire app today on iPhone, Android, Roku, Apple TV, Samsung, and more.
+
+
+
+📰 Follow me on the Daily Wire app or DailyWire.com to read my daily articles and receive my Friday newsletter.
+
+
+
+🍿 Watch Daily Wire's new movie "Confession" only at: https://www.dailywire.com/videos/confession
+
+
+
+📘 My book "Lions and Scavengers: The True Story of America (and Her Critics)" is available here: https://dwplus.shop/LionsandScavengers
+
+
+
+👕 Get your Ben Shapiro merch here: https://dwplus.shop/BenShapiroMerch
+
+
+
+- - -
+
+
+
+Socials:
+
+
+
+YouTube — https://youtube.com/@BenShapiro
+
+Facebook — https://www.facebook.com/officialbenshapiro
+
+Instagram — https://www.instagram.com/officialbenshapiro
+
+Snapchat — https://www.snapchat.com/officialbenshapiro
+
+TikTok — https://www.tiktok.com/@real.benshapiro
+
+X — https://twitter.com/benshapiro
+
+
+
+- - -
+
+
+
+Privacy Policy: https://www.dailywire.com/privacy
+
+
+Learn more about your ad choices. Visit podcastchoices.com/adchoices
+
+Originally aired November 28, 2026.</description>
+      <pubDate>Fri, 11 Dec 2026 14:20:18 +0000</pubDate>
+      <guid isPermaLink="false">69b90cb2-eaa9-11f1-95bd-57553c0525c2</guid>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/pfx.vpixl.com/2jSe3/claritaspod.com/measure/mgln.ai/e/121/traffic.megaphone.fm/BVDWV1315130915.mp3" length="0" type="audio/mpeg" />
+      <itunes:duration>1304</itunes:duration>
+    </item>
+    <item>
+      <title>EnergyTech Podcast: LoRaWAN, Git, and Custom Ignition Modules | Benjamin Freeman - Ep. 119</title>
+      <description>&lt;p&gt;YouTube description
+&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;p&gt;How does LoRaWAN sensor data become an Ignition tag you can use for alarms and history? Benjamin Freeman, CTO of OperaMetrix, walks through how his team built the LoRaWAN network server into its Ignition module and made decoded device readings available in a tag provider.
+&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;p&gt;Recorded with Mike Flores at the Ignition Community Conference (ICC 2026) in Sacramento, California, this episode follows that data path from a wireless sensor and gateway into Ignition. Benjamin explains how teams can reuse compatible JavaScript payload decoders from device manufacturers and talks through a hardware setup that pairs LoRaWAN with Ignition Edge.
+&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;p&gt;We also cover Git version control inside Ignition Designer, on-premises and hosted SMS alarm notifications, and HyperB’Assist, the Ignition application OperaMetrix built for Bessac to track maintenance interventions in pressurized tunnel-boring chambers. Benjamin also shares what happened when a client used AI to draft API specifications and his own team had to pull out the requirements that mattered.
+&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;p&gt;IN THIS EPISODE
+&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;p&gt;⚡ Turn LoRaWAN sensor readings into Ignition tags for alarms and historical logging  
+&lt;/p&gt;
+&lt;p&gt;⚡ Reuse compatible JavaScript payload decoders from device manufacturers  
+&lt;/p&gt;
+&lt;p&gt;⚡ Manage Git branches and review changes inside Ignition Designer  
+&lt;/p&gt;
+&lt;p&gt;⚡ Choose between on-premises and hosted SMS alarm notifications  
+&lt;/p&gt;
+&lt;p&gt;⚡ See how OperaMetrix uses Ignition to track maintenance in pressurized tunnel-boring chambers  
+&lt;/p&gt;
+&lt;p&gt;⚡ Pull actionable requirements from AI-generated project specs
+&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;p&gt;00:00 Meet Benjamin Freeman at ICC 2026
+&lt;/p&gt;
+&lt;p&gt;00:36 What a French integrator saw at its first ICC
+&lt;/p&gt;
+&lt;p&gt;01:46 Ignition’s move to annual releases
+&lt;/p&gt;
+&lt;p&gt;02:33 Catalyst, MCP, and AI-assisted development
+&lt;/p&gt;
+&lt;p&gt;03:55 Why OperaMetrix builds its own Ignition modules
+&lt;/p&gt;
+&lt;p&gt;05:07 Connecting LoRaWAN devices to Ignition
+&lt;
+
+Originally aired December 7, 2026.</description>
+      <pubDate>Fri, 11 Dec 2026 14:20:18 +0000</pubDate>
+      <guid isPermaLink="false">yt:video:OcdQ6LXyfZA</guid>
+      <enclosure url="https://mcdn.podbean.com/mf/web/i62y8r2exk8oz237/yt_video_OcdQ6LXyfZA_py2bs3.mp3" length="20550678" type="audio/mpeg" />
+      <itunes:duration>1284</itunes:duration>
+    </item>
+    <item>
+      <title>Freakonomics Radio: 699. Is a Chatbot as Good as a Therapist?</title>
+      <description>&lt;p&gt;More Americans than ever are getting mental health care. But there aren’t nearly enough therapists to go around. So researchers built a chatbot to take up the slack — and the early results are surprisingly good. (Part two of a &lt;a href="https://freakonomics.com/managing-misery/" rel="noopener noreferrer"&gt;two-part series&lt;/a&gt;.)&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;SOURCES:&lt;/strong&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.pimcuijpers.com/blog/" rel="noopener noreferrer"&gt;&lt;u&gt;Pim Cuijpers&lt;/u&gt;&lt;/a&gt;, professor emeritus of clinical psychology at Vrije Universiteit Amsterdam.&lt;/li&gt;&lt;li&gt;&lt;a href="https://wagner.nyu.edu/community/faculty/sherry-glied" rel="noopener noreferrer"&gt;&lt;u&gt;Sherry Glied&lt;/u&gt;&lt;/a&gt;, economist and professor at the Robert F. Wagner Graduate School of Public Service at New York University.&lt;/li&gt;&lt;li&gt;&lt;a href="https://geiselmed.dartmouth.edu/jacobsonlab/people/" rel="noopener noreferrer"&gt;&lt;u&gt;Nick Jacobson&lt;/u&gt;&lt;/a&gt;, associate professor of biomedical data science, psychiatry, and computer science at Dartmouth College.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;RESOURCES:&lt;/strong&gt;&lt;ul&gt;&lt;li&gt;"&lt;a href="https://www.cnn.com/2026/05/21/health/mental-disorder-rate-worldwide-study-wellness" rel="noopener noreferrer"&gt;&lt;u&gt;Nearly 1.2 billion people worldwide are living with mental disorders. The number has been growing&lt;/u&gt;&lt;/a&gt;," by Kristen Rogers (&lt;i&gt;CNN, &lt;/i&gt;2026).&lt;/li&gt;&lt;li&gt;"&lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12805075/" rel="noopener noreferrer"&gt;&lt;u&gt;Innovations to improve outcomes and uptakes of psychotherapies for mental disorders: a state-of-the-art review&lt;/u&gt;&lt;/a&gt;," by Pim Cuijpers, Mathias Harrer, and Toshi A. Furukawa (&lt;i&gt;World Psychiatry, &lt;/i&gt;2026).&lt;/li&gt;&lt;li&gt;"&lt;a href="https://www.nber.org/papers/w32354" rel="noopener noreferrer"&gt;&lt;u&gt;Macroeconomics of Mental Health&lt;/u&gt;&lt;/a&gt;," by Boaz Abramson, Job Boerma, and Aleh Tsyvinski (&lt;i&gt;NBER, &lt;/i&gt;2025).&lt;/li&gt;&lt;li&gt;"&lt;a href="https://ai.nejm.org/doi/10.1056/AIoa2400802" rel="noopener noreferrer"&gt;&lt;u&gt;Randomized Trial of a Generative AI Chatbot for M</description>
+      <pubDate>Fri, 11 Dec 2026 14:20:18 +0000</pubDate>
+      <guid isPermaLink="false">06e12161-f934-4800-88e0-a796e7123789</guid>
+      <enclosure url="https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&amp;awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&amp;feed=Y8lFbOT4" length="55398650" type="audio/mpeg" />
+      <itunes:duration>00:57:42</itunes:duration>
+    </item>
     <item>
       <title>Conan O’Brien Needs A Friend: A Very Merry White Elephant with Conan and the Chill Chums</title>
       <description>&lt;p&gt;Conan and the Chums enjoy festive holiday cocktails paired with a heated white elephant gift exchange.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Wanna get a chance to talk to Conan? Submit here: &lt;a href="https://teamcoco.com/apply" rel="noopener noreferrer"&gt;&lt;strong&gt;teamcoco.com/apply&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
@@ -117,78 +281,6 @@ Originally aired October 27, 2026.</description>
       <guid isPermaLink="false">Kajabi-2149277316</guid>
       <enclosure url="https://app.kajabi.com/podcasts/medias/2149277316.mp3" length="129805954" type="audio/mpeg" />
       <itunes:duration>5408</itunes:duration>
-    </item>
-    <item>
-      <title>NerdWallet's Smart Money Podcast: Budget Rehab: Navigate Three and a Half Cars, Daycare Costs and an Unreliable Bonus</title>
-      <description>Learn why a CFP with $2 million saved could still run a monthly budget deficit.
-
-How can a household bringing in close to $10,000 a month still end up short by a few hundred to a thousand dollars? Hosts Sean Pyles, CFP®, and Elizabeth Ayoola review the budget of Ari, a certified financial planner who left her corporate job to start her own practice and is now juggling a toddler, a preschooler and more than $3,000 a month in child care. They dig into why her household's needs and wants add up to about 80% of its income, how a relied-upon annual bonus could be masking a deeper cash flow problem, and why keeping three and a half cars, including one with a $10-a-month remote-start subscription, is adding up fast.
-
-Then, are medical bills always accurate, and is it fair to tell people to just budget better in this economy? Sean and Elizabeth close out the episode with their hot takes, covering how common medical billing errors may be and what to scrutinize before you pay, plus how rising rent, grocery and gas prices are squeezing households that may have little left to cut.
-
-See how many renter households spend more than half their income on rent and utilities in the Joint Center for Housing Studies of Harvard University's America's Rental Housing 2026 report: https://www.jchs.harvard.edu/sites/default/files/reports/files/
-
-Want us to review your budget? Fill out this form — completely anonymously if you want — and we might feature your budget in a future segment! https://docs.google.com/forms/d/e/1FAIpQLScK53yAufsc4v5UpghhVfxtk2MoyooHzlSIRBnRxUPl3hKBig/viewform?usp=header
-
-To send the Nerds your money questions, call or text the Nerd hotline at 901-730-6373 or email podcast@nerdwallet.com.
-
-Like what you hear? Please leave us a review and tell a friend.
-
-*The show notes were created with the assistance of AI. They have been reviewed by our editorial team for accuracy and quality.&amp;nbsp;
-Learn more about your ad choices. Visit megaphone.fm/adchoices
-
-Originally aired November 23, 2026.</description>
-      <pubDate>Tue, 08 Dec 2026 14:20:28 +0000</pubDate>
-      <guid isPermaLink="false">1f28fa3c-e701-11f1-b05b-c3356d83b8f2</guid>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pfx.vpixl.com/ImlsU/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/pscrb.fm/rss/p/traffic.megaphone.fm/ARML1560361608.mp3" length="0" type="audio/mpeg" />
-      <itunes:duration>2723</itunes:duration>
-    </item>
-    <item>
-      <title>This American Life: 189: Hitler’s Yacht</title>
-      <description>&lt;p&gt;After World War II, a boat arrived in America that came to be known as "Hitler's Yacht." There's no real evidence Hitler ever set foot on it, but the name got attached in the 1950s, and it stuck. What followed is a modern-day fable about what happens when the free market, the media, World War II buffs, neo-Nazis, and Holocaust survivors all collide over one enormous Nazi tourist trap.
-
-&lt;/p&gt;&lt;p&gt;&lt;p&gt;Become a &lt;a href="https://thisamericanlife.supercast.com/?&amp;utm_source=rss&amp;utm_medium=shownotes"&gt;This American Life Partner&lt;/a&gt; to listen ad-free and receive regular bonus episodes. A subscription also &lt;a href="https://thisamericanlife.supercast.com/gifts/new?utm_campaign=lifepartners-gift&amp;utm_source=rss&amp;utm_medium=shownotes"&gt;makes a great holiday gift!&lt;/a&gt;&lt;/p&gt;&lt;/p&gt;&lt;p&gt;(00:00:00) Prologue: Host Ira Glass joins a tour of the German submarine on permanent display at Chicago's Museum of Science and Industry. (3 minutes)&lt;/p&gt;&lt;p&gt;(00:03:05) Act One: Reporter Alix Spiegel tells the story of the Ostwind, a German racing yacht that came to be known as "Hitler's Yacht." She follows the boat through a string of American owners to a dock in Jacksonville, Florida, owned by J.J. Nelson, a man with a lot of stories. (25 minutes)&lt;/p&gt;&lt;p&gt;(00:29:09) Act Two: Alix Spiegel continues. After a public promise to sink the yacht, J.J. faces threats, a lawsuit, and a half-million-dollar offer from a neo-Nazi group. Years later, on a drive around Jacksonville with J.J., Alix keeps running into pieces of the boat. (28 minutes)&lt;/p&gt;&lt;p&gt;Transcripts are available at &lt;a href="https://www.thisamericanlife.org/189/transcript"&gt;thisamericanlife.org&lt;/a&gt; / This American Life &lt;a href='https://www.thisamericanlife.org/page/privacy-policy'&gt;privacy policy&lt;/a&gt;.  / Learn more about &lt;a href='https://podcastchoices.com/adchoices'&gt;sponsor message choices&lt;/a&gt;.&lt;/p&gt;
-
-Originally aired December 6, 2026.</description>
-      <pubDate>Mon, 07 Dec 2026 14:20:34 +0000</pubDate>
-      <guid isPermaLink="false">37484 at https://www.thisamericanlife.org</guid>
-      <enclosure url="https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&amp;awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&amp;nocache" length="0" type="audio/mpeg" />
-      <itunes:duration>01:01:01</itunes:duration>
-    </item>
-    <item>
-      <title>Where Should We Begin? with Esther Perel: We Need to Talk About Your Dad</title>
-      <description>As her son reaches his teenage years, a mother realizes they have never truly talked about the father who slowly disappeared from his life. Afraid of causing more pain, she has spent years avoiding the conversation. Esther helps her see that the goal isn't to explain the past, but to open a door that has been closed for far too long. 
-
-
-
-Esther Callings are a one time, 45-60 minute interventional phone call with Esther. They are edited for time, clarity, and anonymity. If you have a question you would like to talk through with Esther, send a voice memo to producer@estherperel.com. 
-
-
-
-Producer’s Note:&amp;nbsp;When our anonymous guests&amp;nbsp;do a session with Esther for the podcast, it is an act of generosity for everyone who listens. These sessions are meant not only to support the people in the room with Esther, but all of us who learn from their stories. Our stories have many chapters, and what you hear is just one moment in someone’s journey. So even though the sessions are anonymous, please remember that real people are behind them and they may be reading your comments.
-
-
-
-Relationships are undergoing a massive cultural shift. We've never been more connected, and we've never felt more disconnected. We crave understanding and collective experience. We want to be seen but we're optimizing for isolation. Esther believes that the only way to improve our relationships is to remember the basics of being together. This is why she's inviting you to join her for an immersive experience: her international tour, Strangers, Friends, and Lovers. Tickets are selling fast. Get yours now at estherperel.com/tour.
-
-
-
-Also, please join me on Entre Nous, my new home on Substack for anyone who wants to live, love, and work with more connection and imagination. I invite you to sign up and become a free or paid member at estherperel.substack.com
-Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
-      <pubDate>Mon, 07 Dec 2026 14:20:34 +0000</pubDate>
-      <guid isPermaLink="false">909d15bc-cfcf-11f0-9a3b-b3f6c1048772</guid>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7291930026.mp3" length="0" type="audio/mpeg" />
-      <itunes:duration>2917</itunes:duration>
-    </item>
-    <item>
-      <title>Book Friends Forever Podcast: Episode 375: 2026 Gift Guide!</title>
-      <description>&lt;p&gt;Alvina is back and gives the sad update about her father's passing. After they catch up with each other's lives, Grace and Alvina share their suggestions for gifts this holiday season, including warmies stuffed animals, chai, special pencils, and carrot-shaped pens. Grace shares some gifts to pair with her books, including A Big Mooncake for Little Star and Where the Mountain Meets the Moon.&lt;/p&gt; &lt;p&gt;For the Fortune Cookie segment they talk about grief, in particular they discuss the Two-Track Model of Grief. Track one focuses on your daily wellbeing and functioning, and track two focuses on the ongoing emotional relationship with the person who has passed. And they end as always with what they're grateful for.&lt;/p&gt; &lt;p&gt;Click here to become a Patreon member: &lt;a href= "https://www.patreon.com/Bookfriendsforever1"&gt;https://www.patreon.com/Bookfriendsforever1&lt;/a&gt;&lt;/p&gt; &lt;p&gt;Follow us on YouTube: &lt;a href= "https://www.youtube.com/@Bookfriendsforever_podcast"&gt;https://www.youtube.com/@Bookfriendsforever_podcast&lt;/a&gt;&lt;/p&gt; &lt;p&gt;Follow us on Instagram: https://www.instagram.com/bookfriendsforever_podcast/&lt;/p&gt;
-
-Originally aired December 4, 2026.</description>
-      <pubDate>Mon, 07 Dec 2026 14:20:34 +0000</pubDate>
-      <guid isPermaLink="false">18827a18-dab1-46d4-a598-499ca9ee0a33</guid>
-      <enclosure url="https://traffic.libsyn.com/secure/hachetteaudiopodcasts/Sequence_76_YouTube_1.mp3?dest-id=1110215" length="59294248" type="audio/mpeg" />
-      <itunes:duration>01:00:14</itunes:duration>
     </item>
   </channel>
 </rss>
