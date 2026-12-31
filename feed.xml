@@ -5,11 +5,92 @@
     <description>A personal mix: fresh episodes from Oliver's favorite podcasts, a few at a time, refreshed daily.</description>
     <link>https://github.com/</link>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:21:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:21:15 +0000</lastBuildDate>
     <itunes:author>Oliver</itunes:author>
     <itunes:summary>A personal mix: fresh episodes from Oliver's favorite podcasts, a few at a time, refreshed daily.</itunes:summary>
     <itunes:explicit>yes</itunes:explicit>
     <itunes:image href="https://raw.githubusercontent.com/hzector/podcast-picks/main/o-fresh-cover.png" />
+    <item>
+      <title>Conan O’Brien Needs A Friend: Willem Dafoe</title>
+      <description>&lt;p&gt;Actor Willem Dafoe feels like a boy about being Conan O’Brien’s friend.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Willem sits down with Conan to discuss reuniting with director Robert Eggers for his new film &lt;i&gt;Werwulf&lt;/i&gt;, beginning in the New York theatre scene before breaking out as a movie star, and taking a distinct approach to iconic roles from &lt;i&gt;Platoon&lt;/i&gt;&amp;nbsp;to &lt;i&gt;Spider-Man&lt;/i&gt;.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;For Conan videos, tour dates and more visit &lt;a href="https://teamcoco.com/" rel="noopener noreferrer"&gt;TeamCoco.com&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Got a question for Conan? Call our voicemail: (323) 362-2295.&lt;/p&gt;
+&lt;p&gt;&lt;p&gt;Get access to all the podcasts you love, music channels and radio shows with the SiriusXM App! Get 3 months free using this show link: &lt;a href="https://siriusxm.com/conan"&gt;https://siriusxm.com/conan&lt;/a&gt;.&lt;/p&gt;&lt;/p&gt;&lt;br/&gt; &lt;p&gt;Hosted by Simplecast, an AdsWizz company. See &lt;a href="https://pcm.adswizz.com"&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for advertising.&lt;/p&gt;
+
+Originally aired December 28, 2026.</description>
+      <pubDate>Thu, 31 Dec 2026 14:20:11 +0000</pubDate>
+      <guid isPermaLink="false">0e78a2e5-3ba2-486d-8b80-3cfc471aea4e</guid>
+      <enclosure url="https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/1f246019-da8c-4938-b086-43b26c407dc8/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&amp;awEpisodeId=1f246019-da8c-4938-b086-43b26c407dc8&amp;feed=dHoohVNH" length="57291451" type="audio/mpeg" />
+      <itunes:duration>00:59:40</itunes:duration>
+    </item>
+    <item>
+      <title>People I (Mostly) Admire: 54. Andrew Yang Is Not Giving Up on Politics — or the U.S. — Yet</title>
+      <description>&lt;p&gt;He’s tried to shake up the status quo — as a Democratic presidential candidate, a New York City mayoral candidate, and now the founder of the Forward party. Will his third try be the charm? Andrew talks with Steve about what it’s like to lose an election and why a third political party might be the best chance for avoiding a new civil war. &amp;nbsp;This episode originally aired on December 3rd, 2021.&lt;/p&gt;&lt;br/&gt; &lt;p&gt;Hosted by Simplecast, an AdsWizz company. See &lt;a href="https://pcm.adswizz.com"&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for advertising.&lt;/p&gt;
+
+Originally aired December 26, 2026.</description>
+      <pubDate>Thu, 31 Dec 2026 14:20:11 +0000</pubDate>
+      <guid isPermaLink="false">fd3de77b-b339-4199-9c3f-27983ba7273a</guid>
+      <enclosure url="https://pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2b111688-246c-4b06-9e6e-c18015cf7bb1/episodes/98fa2c4a-cd9e-4c8c-a3c1-a24352c14f52/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=2b111688-246c-4b06-9e6e-c18015cf7bb1&amp;awEpisodeId=98fa2c4a-cd9e-4c8c-a3c1-a24352c14f52&amp;feed=rP60Wf24" length="51096178" type="audio/mpeg" />
+      <itunes:duration>00:53:13</itunes:duration>
+    </item>
+    <item>
+      <title>EnergyTech Podcast: Inside the Ignition Firebrand Award-Winning Midstream SCADA Transformation - Ep. 114</title>
+      <description>&lt;p&gt;What does an ICC 2026 Discover Gallery Award-winning pipeline SCADA rebuild look like? Ryan Burris, SCADA Project Manager at MVP Holdings, joins Mike Flores at ICC 2026 to explain how the company replaced fragmented Wonderware and Geo SCADA systems with an API 1165-aligned Operational Intelligence Platform designed around the controller.
+&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;p&gt;Ryan walks through the decisions behind the rebuild: reusable UDTs, an API 1165-aligned HMI, Ignition Perspective, mobile-ready design, standardized alarms, and analytics embedded directly in operator workflows. He explains why quick min, max, and average views can help controllers understand their lines without leaving the main SCADA experience.
+&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;p&gt;The conversation also covers the value of learning from the Ignition community, designing with controller and field feedback, live line balancing, AI-assisted scripting and design, and what new AI capabilities inside Ignition could mean for future projects. Ryan reflects on the 2026 Discover Gallery win as a long-term goal and a north star for the rebuild.
+&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;p&gt;IN THIS EPISODE
+&lt;/p&gt;
+&lt;p&gt;⚡ Why the project earned a 2026 Discover Gallery Award
+&lt;/p&gt;
+&lt;p&gt;⚡ Replacing four legacy Wonderware and Geo SCADA systems
+&lt;/p&gt;
+&lt;p&gt;⚡ Building an enterprise pipeline SCADA platform from a blank slate
+&lt;/p&gt;
+&lt;p&gt;⚡ Structuring UDTs and alarms around API 1165 requirements
+&lt;/p&gt;
+&lt;p&gt;⚡ Designing a mobile-ready Ignition Perspective experience
+&lt;/p&gt;
+&lt;p&gt;⚡ Turning traditional SCADA into an Operational Intelligence Platform
+&lt;/p&gt;
+&lt;p&gt;⚡ Embedding min, max, average, and trend analytics for controllers
+&lt;/p&gt;
+&lt;p&gt;⚡ Using feedback from control-room and field teams
+&lt;/p&gt;
+&lt;p&gt;⚡ Bringing SCADA ownership and development in-house
+&lt;/p&gt;
+&lt;p&gt;⚡ Learning from the Ignition community
+&lt;/p&gt;
+&lt;p&gt;⚡ Using AI to review scripts and explore design options
+&lt;/p&gt;
+&lt;p&gt;⚡ What future AI capabilities could change inside Ignition
+&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+&lt;p&gt;If you were rebuilding a pipeline SCADA platform from scratch, what would you
+
+Originally aired November 9, 2026.</description>
+      <pubDate>Thu, 31 Dec 2026 14:20:11 +0000</pubDate>
+      <guid isPermaLink="false">yt:video:bhf6RQkIkwc</guid>
+      <enclosure url="https://mcdn.podbean.com/mf/web/b99rvj2w8bsfs742/yt_video_bhf6RQkIkwc_wgdxza.mp3" length="18855017" type="audio/mpeg" />
+      <itunes:duration>1178</itunes:duration>
+    </item>
+    <item>
+      <title>Manufacturing Happy Hour: 313: Inside an AI Native Machine Shop: The Power and Pitfalls of AI in Manufacturing featuring Jamie Marzilli</title>
+      <description>&lt;p&gt;​AI can take a lot off a machine shop’s workload. It can put a few things back on it, too.&lt;/p&gt;&lt;p&gt;​Chris sits down with Jamie Marzilli, Founder and CEO of WarpCore AI. Jamie took his machine shop paperless in 2020 and began building AI agents in April of this year. He now has dozens running across the shop, all feeding into Dexter, an AI assistant named after the shop dog.&lt;/p&gt;&lt;p&gt;​Jamie shares what he’s learned from putting AI into practice on the shop floor, including why the technology needs to be trained and managed much like a new hire. He also looks at the less obvious consequences of automating work, and why solving one problem can leave you with another.&lt;/p&gt;&lt;p&gt;​In this episode, find out:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;​How a chatbot and a photo of an alarm code helped Jamie find a shorted sensor without calling a technician&lt;/li&gt;&lt;li&gt;​Why Jamie thinks the AI doom pitch is a marketing problem, and what a hypothetical $300 billion bet has to do with it&lt;/li&gt;&lt;li&gt;​What AI can take off a person’s plate (90% of the work) and what it can’t (the gut-check decisions), and why few people want to manage anyway&lt;/li&gt;&lt;li&gt;​What tribal knowledge really means and how recorded meetings feed it back to the shop&lt;/li&gt;&lt;li&gt;​Why Jamie expects diminishing gains from AI, and why manufacturing may be one of the last industries it replaces&lt;/li&gt;&lt;li&gt;​How Paul Van Metre’s book Precision Manufacturing, Precision Business led Jamie to Grit 3D, the core values his shop uses to decide who fits&lt;/li&gt;&lt;/ul&gt;&lt;br/&gt;&lt;p&gt;&lt;u&gt;​&lt;a href="http://manufacturinghappyhour.com/iTunes" rel="noopener noreferrer" target="_blank"&gt;Enjoying the show? Please leave us a review here.&lt;/a&gt;&lt;/u&gt; Even one sentence helps. It’s feedback from Manufacturing All-Stars like you that keeps us going!&lt;/p&gt;&lt;p&gt;​Tweetable Quotes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;​“&lt;em&gt;AI is going to allow people to make the jump to being a manager much, much faster because you can remove 90% of the work using AI.&lt;/em&gt;” - Jamie Marzilli, Founder and CEO of WarpCore AI&lt;/li&gt;&lt;li&gt;​“&lt;em&gt;If you can articula
+
+Originally aired December 1, 2026.</description>
+      <pubDate>Thu, 31 Dec 2026 14:20:11 +0000</pubDate>
+      <guid isPermaLink="false">f7865c30-de07-42fc-adcc-80cb4a55d214</guid>
+      <enclosure url="https://episodes.captivate.fm/episode/f7865c30-de07-42fc-adcc-80cb4a55d214.mp3" length="70273691" type="audio/mpeg" />
+      <itunes:duration>48:45</itunes:duration>
+    </item>
     <item>
       <title>Freakonomics Radio: “We’ve Got to Figure Out How to Live Together”</title>
       <description>&lt;p&gt;The conductor Jeannette Sorrell hears Handel’s &lt;i&gt;Messiah &lt;/i&gt;as a story about overcoming adversity and exclusion. A startling discovery about her own family gave it an even deeper meaning. (A companion episode to our “Making ‘Messiah’” &lt;a href="https://freakonomics.com/making-messiah/" rel="noopener noreferrer"&gt;&lt;u&gt;series&lt;/u&gt;&lt;/a&gt;.)&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;SOURCES:&amp;nbsp;&lt;ul&gt;&lt;li&gt;&lt;a href="https://jeannettesorrell.com/about/" rel="noopener noreferrer"&gt;&lt;u&gt;Jeannette Sorrell&lt;/u&gt;&lt;/a&gt;, founder and artistic director of Apollo's Fire, conductor, and harpsichordist.&lt;br&gt;&amp;nbsp;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;RESOURCES:&amp;nbsp;&lt;ul&gt;&lt;li&gt;"&lt;a href="https://newyorkclassicalreview.com/2026/12/sorrell-leads-a-warm-and-glowing-messiah-with-the-philharmonic/" rel="noopener noreferrer"&gt;&lt;u&gt;Sorrell leads a warm and glowing 'Messiah' with the Philharmonic&lt;/u&gt;&lt;/a&gt;," by George Grella (&lt;i&gt;New York Classical Review, &lt;/i&gt;2026).&lt;/li&gt;&lt;li&gt;&lt;p&gt;"&lt;a href="https://www.telegraph.co.uk/culture/music/classicalconcertreviews/10816599/Apollos-Fire-Birmingham-Town-Hall-review-agile-grace-and-unforced-energy.html?ICID=continue_without_subscribing_reg_first" rel="noopener noreferrer"&gt;&lt;u&gt;Apollo’s Fire, Birmingham Town Hall, review: 'agile grace and unforced energy&lt;/u&gt;&lt;/a&gt;,'" by Ivan Hewett (&lt;i&gt;The Telegraph, &lt;/i&gt;2014).&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;EXTRAS:&lt;ul&gt;&lt;li&gt;"&lt;a href="https://freakonomics.com/making-messiah/" rel="noopener noreferrer"&gt;&lt;u&gt;Making &lt;/u&gt;&lt;i&gt;&lt;u&gt;Messiah&lt;/u&gt;&lt;/i&gt;&lt;u&gt;,&lt;/u&gt;&lt;/a&gt;" by &lt;i&gt;Freakonomics Radio &lt;/i&gt;(2025).&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;br/&gt; &lt;p&gt;Hosted by Simplecast, an AdsWizz company. See &lt;a href="https://pcm.adswizz.com"&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for advertising.&lt;/p&gt;</description>
@@ -207,47 +288,6 @@ Originally aired September 29, 2026.</description>
       <guid isPermaLink="false">Kajabi-2149276928</guid>
       <enclosure url="https://app.kajabi.com/podcasts/medias/2149276928.mp3" length="175544225" type="audio/mpeg" />
       <itunes:duration>7313</itunes:duration>
-    </item>
-    <item>
-      <title>No Stupid Questions: 106. Did Your Early Childhood Determine the Course of Your Life?</title>
-      <description>&lt;p&gt;Are we all either secure, avoidant, or anxious? How does your relationship with your parents shape your romantic partnerships? And what is Stephen’s attachment style? This episode originally aired on July 10th, 2022.&lt;/p&gt;&lt;br/&gt; &lt;p&gt;Hosted by Simplecast, an AdsWizz company. See &lt;a href="https://pcm.adswizz.com"&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for advertising.&lt;/p&gt;
-
-Originally aired December 20, 2026.</description>
-      <pubDate>Mon, 28 Dec 2026 14:20:17 +0000</pubDate>
-      <guid isPermaLink="false">48dd9dd6-adf3-4736-9979-08c9bc66736c</guid>
-      <enclosure url="https://pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/fab071f4-583a-498c-a495-58f7d4c71242/episodes/aa8e848c-76c5-40a1-be89-006d48bfc85f/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fab071f4-583a-498c-a495-58f7d4c71242&amp;awEpisodeId=aa8e848c-76c5-40a1-be89-006d48bfc85f&amp;feed=dfh_verV" length="35026901" type="audio/mpeg" />
-      <itunes:duration>00:36:29</itunes:duration>
-    </item>
-    <item>
-      <title>Conan O’Brien Needs A Friend: Fiddle Me This</title>
-      <description>&lt;p&gt;Conan chats with John in Morehead, KY about crafting handmade fiddles and his most unusual and impressive design for an instrument.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Wanna get a chance to talk to Conan? Submit here: &lt;a href="https://teamcoco.com/apply" rel="noopener noreferrer"&gt;&lt;strong&gt;teamcoco.com/apply&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;p&gt;Get access to all the podcasts you love, music channels and radio shows with the SiriusXM App! Get 3 months free using this show link: &lt;a href="https://siriusxm.com/conan"&gt;https://siriusxm.com/conan&lt;/a&gt;.&lt;/p&gt;&lt;/p&gt;&lt;br/&gt; &lt;p&gt;Hosted by Simplecast, an AdsWizz company. See &lt;a href="https://pcm.adswizz.com"&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for advertising.&lt;/p&gt;
-
-Originally aired December 24, 2026.</description>
-      <pubDate>Sun, 27 Dec 2026 14:20:23 +0000</pubDate>
-      <guid isPermaLink="false">c84ca490-e166-4d8f-b2b5-39084b1cac6e</guid>
-      <enclosure url="https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/8f469ca2-bdb2-43cc-b578-5ac5b8ab968b/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&amp;awEpisodeId=8f469ca2-bdb2-43cc-b578-5ac5b8ab968b&amp;feed=dHoohVNH" length="24760005" type="audio/mpeg" />
-      <itunes:duration>00:25:47</itunes:duration>
-    </item>
-    <item>
-      <title>Planet Money: Beach houses are falling into the ocean. And you’re paying for it</title>
-      <description>Over the past few years, beach houses on coastlines around the country have been falling into the sea, leaving behind floating debris fields and millions of dollars in clean up. So why are homeowners letting them simply be taken by the ocean? And why are they so often filled with stuff? &lt;br/&gt;&lt;br/&gt;On today’s show, NPR's Rebecca Hersher digs into the upside-down world of FEMA flood insurance to understand the web of incentives pushing homeowners to let their homes collapse. And she uncovers an abandoned solution to this problem that lawmakers came up with decades ago. &lt;br/&gt;&lt;br/&gt;For more photos and to see videos of beach houses falling into the ocean, check out Rebecca’s original story: &lt;a href="https://www.npr.org/2026/09/17/nx-s1-5844642/fema-homes-collapse-ocean-climate-north-carolina-maine"target="_blank"   &gt;People's houses are collapsing into the ocean. FEMA gives them no other option&lt;/a&gt; &lt;br/&gt;&lt;br/&gt;&lt;em&gt;Read: &lt;/em&gt;&lt;br&gt; - Our book: &lt;a href="https://lnk.to/i3AukBdD"target="_blank"   &gt;Planet Money: A Guide to the Economic Forces That Shape Your Life&lt;/a&gt; &lt;br&gt; - Our weekly longform &lt;a href="https://n.pr/3zrFvUB"target="_blank"   &gt;Planet Money newsletter&lt;/a&gt;&lt;br&gt; - Our weekly &lt;a href="https://www.npr.org/newsletter/indicator"target="_blank"   &gt;Indicator round-up newsletter&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;&lt;em&gt;Follow: &lt;/em&gt;&lt;br&gt; - &lt;a href="https://n.pr/3FqLuws"target="_blank"   &gt;Instagram&lt;/a&gt;&lt;br&gt; - &lt;a href="https://n.pr/3sGZdrq"target="_blank"   &gt;TikTok&lt;/a&gt;&lt;br&gt; - &lt;a href="https://lnk.to/iCVDaW3C"target="_blank"   &gt;YouTube&lt;/a&gt;&lt;br&gt; - &lt;a href="https://n.pr/3h92GwS"target="_blank"   &gt;Facebook&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;&lt;em&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include bonus episodes and sponsor-free listening. Learn more at&lt;/em&gt;&lt;a href="http://plus.npr.org/"target="_blank"   &gt;&lt;em&gt; plus.npr.org&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.&lt;/em&gt;&lt;br/&gt;&lt;br/&gt;&lt;em&gt;This episode of &lt;/em&gt;Planet Money&lt;em&gt; was hosted by Alexi Horowitz-Ghazi. It was produced by Sam Yellowhorse Kesler. It was ed
-
-Originally aired December 12, 2026.</description>
-      <pubDate>Sun, 27 Dec 2026 14:20:23 +0000</pubDate>
-      <guid isPermaLink="false">665ce454-5c59-4765-bec6-5ead5765610c</guid>
-      <enclosure url="https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&amp;awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&amp;feed=hvWWWzRv&amp;t=podcast&amp;e=nx-s1-6076356&amp;p=510289&amp;d=1584&amp;size=25347619" length="25347619" type="audio/mpeg" />
-      <itunes:duration>1584</itunes:duration>
-    </item>
-    <item>
-      <title>Book Friends Forever Podcast: Episode 371: Humility! And Little Stone Buddha!</title>
-      <description>&lt;p&gt;Alvina is back from vacation and Grace is finished with the first leg of her tour. They discuss the recent events involving Kelly Clarkson and the Brooklyn store Art of Play (the controversy has thankfully died down by now), and use the incident to discuss the concept of humility. They talk about whether humility is actually something that our culture values and if it's something to strive for, and if it is, they discuss 15 ways to practice humility in your life. Then, since Grace is in the midst of her tour for LITTLE STONE BUDDHA, Grace tells Alvina about the book, including its origins: it was inspired by the book THE LITTLE HOUSE by Virginia Lee Burton, as well as the real life Oakland Buddha. And they end as always with what they're grateful for.&lt;/p&gt; &lt;p&gt;Click here to become a Patreon member: &lt;a href= "https://www.patreon.com/Bookfriendsforever1"&gt;https://www.patreon.com/Bookfriendsforever1&lt;/a&gt;&lt;/p&gt; &lt;p&gt;Follow us on YouTube: &lt;a href= "https://www.youtube.com/@Bookfriendsforever_podcast"&gt;https://www.youtube.com/@Bookfriendsforever_podcast&lt;/a&gt;&lt;/p&gt; &lt;p&gt;Follow us on Instagram: https://www.instagram.com/bookfriendsforever_podcast/&lt;/p&gt;
-
-Originally aired October 23, 2026.</description>
-      <pubDate>Sun, 27 Dec 2026 14:20:23 +0000</pubDate>
-      <guid isPermaLink="false">b0fe30a8-268b-41eb-887b-be2d3330a438</guid>
-      <enclosure url="https://traffic.libsyn.com/secure/hachetteaudiopodcasts/bff_371_1_1.mp3?dest-id=1110215" length="53355606" type="audio/mpeg" />
-      <itunes:duration>54:03</itunes:duration>
     </item>
   </channel>
 </rss>
